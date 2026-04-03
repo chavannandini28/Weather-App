@@ -1,0 +1,85 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(120deg,#667eea,#764ba2);
+}
+
+.container{
+width:350px;
+}
+
+.search-card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.search-card h2{
+margin-bottom:15px;
+}
+
+.search-box{
+display:flex;
+border-radius:30px;
+overflow:hidden;
+border:1px solid #ddd;
+}
+
+.search-box input{
+flex:1;
+padding:10px;
+border:none;
+outline:none;
+}
+
+.search-box button{
+width:50px;
+border:none;
+background:#667eea;
+color:white;
+cursor:pointer;
+}
+
+.weather-card{
+margin-top:20px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+border-radius:20px;
+padding:25px;
+text-align:center;
+color:white;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.icon{
+font-size:55px;
+margin:10px 0;
+}
+
+#temp{
+font-size:60px;
+}
+
+.details{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:20px;
+}
+
+.details div{
+background:rgba(255,255,255,0.2);
+padding:10px;
+border-radius:10px;
+}

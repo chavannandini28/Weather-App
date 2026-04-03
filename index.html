@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="search-card">
+
+<h2>Weather App</h2>
+
+<div class="search-box">
+<input type="text" id="city" placeholder="Enter City Name">
+<button onclick="getWeather()">
+<i class="fa fa-search"></i>
+</button>
+</div>
+
+</div>
+
+<!-- WEATHER CARD -->
+<div class="weather-card" id="weatherCard">
+
+<h3 id="cityName">City</h3>
+
+<div class="icon" id="weatherIcon"></div>
+
+<h1 id="temp">--°C</h1>
+
+<p id="desc">---</p>
+
+<div class="details">
+
+<div>
+<p>Max</p>
+<span id="maxTemp"></span>°
+</div>
+
+<div>
+<p>Min</p>
+<span id="minTemp"></span>°
+</div>
+
+<div>
+<p>Humidity</p>
+<span id="humidity"></span>%
+</div>
+
+<div>
+<p>Wind</p>
+<span id="wind"></span> km/h
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
